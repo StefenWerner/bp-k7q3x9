@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Bijpraten S&amp;E</title>
+  <link>https://stefenwerner.github.io/bp-k7q3x9/</link>
+  <language>nl</language>
+  <description>Sanne en Eva praten je bij over ruimtelijke ontwikkeling, AI-tools en hockey.</description>
+  <itunes:author>Sanne &amp; Eva</itunes:author>
+  <itunes:image href="https://stefenwerner.github.io/bp-k7q3x9/omslag.jpg"/>
+  <itunes:block>Yes</itunes:block>
+  <image><url>https://stefenwerner.github.io/bp-k7q3x9/omslag.jpg</url><title>Bijpraten S&amp;E</title><link>https://stefenwerner.github.io/bp-k7q3x9/</link></image>
+  <item>
+    <title>Bijpraten van 19 december 2026</title>
+    <guid isPermaLink="false">afl-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 07:30:00 +0100</pubDate>
+    <description>AI-tools, hockey, conceptontwikkeling, gebiedsontwikkeling, projectontwikkeling en een lach en een les.</description>
+    <enclosure url="https://stefenwerner.github.io/bp-k7q3x9/afl_2026-12-19.mp3" length="10034925" type="audio/mpeg"/>
+    <itunes:duration>1254</itunes:duration>
+  </item>
+</channel>
+</rss>
