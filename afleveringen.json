@@ -12,11 +12,32 @@
  {
   "datum": "2026-12-20",
   "titel": "Bijpraten van 20 december 2026",
-  "kort": "GPT-6.3 Astra · IOC en hockey · Binckhorst · Oud IJmuiden · De Speld",
-  "html": "",
+  "kort": "OpenAI lanceert GPT-6.3 Astra · Stadiongekte rond Marijne in India · Ontwikkelaars betalen mee aan Haagse tramlijn · Transformatie Nieuwe Kadekwartier in Arnhem · Bas al vier dagen wakker na kerstborrel",
+  "html": "<p><b>AI Tools Radar</b></p><ul><li>OpenAI lanceert GPT-6.3 Astra</li><li>OpenAI introduceert Skydive voor Mac</li></ul><p><b>Langs de Lijn</b></p><ul><li>Stadiongekte rond Marijne in India</li></ul><p><b>De Ruimte In</b></p><ul><li>Ontwikkelaars betalen mee aan Haagse tramlijn</li><li>Amsterdam versoepelt regels om beleggers te lokken</li><li>Te veel horeca ingetekend in nieuwbouwplinten</li></ul><p><b>Van Plan naar Pand</b></p><ul><li>Transformatie Nieuwe Kadekwartier in Arnhem</li><li>Transformatie en geschiedenis van Oud IJmuiden</li></ul><p><b>De Lach &amp; De Les</b></p><ul><li>Bas al vier dagen wakker na kerstborrel (<a href=\"https://speld.nl/2026/12/18/bas-is-4-dagen-na-kerstborrel-op-werk-nog-steeds-wakker-stond-geen-eindtijd-bij\">De Speld (inspiratie voor droogkomische satire)</a>)</li></ul>",
   "mp3": "afl_2026-12-20.mp3",
-  "grootte": 8564027,
-  "duur": 1070,
-  "hoofdstukken": []
+  "grootte": 11079515,
+  "duur": 1385,
+  "hoofdstukken": [
+   {
+    "startTime": 6.4,
+    "title": "AI Tools Radar"
+   },
+   {
+    "startTime": 350.4,
+    "title": "Langs de Lijn"
+   },
+   {
+    "startTime": 471.7,
+    "title": "De Ruimte In"
+   },
+   {
+    "startTime": 830.3,
+    "title": "Van Plan naar Pand"
+   },
+   {
+    "startTime": 1221.1,
+    "title": "De Lach & De Les"
+   }
+  ]
  }
 ]

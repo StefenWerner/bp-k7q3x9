@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
 <channel>
   <title>Bijpraten S&amp;E</title>
   <link>https://stefenwerner.github.io/bp-k7q3x9/</link>
@@ -12,16 +12,18 @@
   <item>
     <title>Bijpraten van 20 december 2026</title>
     <guid isPermaLink="false">afl-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 21:00:00 +0100</pubDate>
-    <description>In deze aflevering: OpenAI GPT-6.3 Astra en de opmars van 'Persistent' redeneren; OpenAI Skydive: computerbesturing via spraak en schermzicht; De zakelijke AI-kloof: explosie van agents tegenover beperkte besluitvorming; IOC heroverweegt olympische status van hockey in 2027; Ontwikkelaars betalen mee aan ov-infra in de Haagse Binckhorst; Amsterdam versoepelt procesregels maar behoudt 80%-betaalbaarheidseis; Horecaplinten in nieuwbouw: ontwerpwens versus structurele leegstand; Twintig jaar transformeren in Oud IJmuiden: lange adem of financieel risico?; Het 'Stadshuwelijk' in Overvecht: sociale huur verdunnen en extern compenseren; Modulaire hoogbouw van Liven World: 20% ketenbesparing bij 332 woningen; Kaderstelling en scope creep: vier dagen doordrinken na de kerstborrel; Verzet van de achterban: transfer Bas Heijne leidt tot hooliganisme.</description>
-    <enclosure url="https://stefenwerner.github.io/bp-k7q3x9/afl_2026-12-20.mp3" length="8564027" type="audio/mpeg"/>
-    <itunes:duration>1070</itunes:duration>
+    <pubDate>Sun, 20 Dec 2026 07:30:00 +0000</pubDate>
+    <description>OpenAI lanceert GPT-6.3 Astra · Stadiongekte rond Marijne in India · Ontwikkelaars betalen mee aan Haagse tramlijn · Transformatie Nieuwe Kadekwartier in Arnhem · Bas al vier dagen wakker na kerstborrel</description>
+    <content:encoded><![CDATA[<p><b>AI Tools Radar</b></p><ul><li>OpenAI lanceert GPT-6.3 Astra</li><li>OpenAI introduceert Skydive voor Mac</li></ul><p><b>Langs de Lijn</b></p><ul><li>Stadiongekte rond Marijne in India</li></ul><p><b>De Ruimte In</b></p><ul><li>Ontwikkelaars betalen mee aan Haagse tramlijn</li><li>Amsterdam versoepelt regels om beleggers te lokken</li><li>Te veel horeca ingetekend in nieuwbouwplinten</li></ul><p><b>Van Plan naar Pand</b></p><ul><li>Transformatie Nieuwe Kadekwartier in Arnhem</li><li>Transformatie en geschiedenis van Oud IJmuiden</li></ul><p><b>De Lach &amp; De Les</b></p><ul><li>Bas al vier dagen wakker na kerstborrel (<a href="https://speld.nl/2026/12/18/bas-is-4-dagen-na-kerstborrel-op-werk-nog-steeds-wakker-stond-geen-eindtijd-bij">De Speld (inspiratie voor droogkomische satire)</a>)</li></ul>]]></content:encoded>
+    <enclosure url="https://stefenwerner.github.io/bp-k7q3x9/afl_2026-12-20.mp3" length="11079515" type="audio/mpeg"/>
+    <itunes:duration>1385</itunes:duration>
+    <podcast:chapters url="https://stefenwerner.github.io/bp-k7q3x9/hoofdstukken_2026-12-20.json" type="application/json+chapters"/>
   </item>
   <item>
     <title>Bijpraten van 19 december 2026</title>
     <guid isPermaLink="false">afl-2026-12-19</guid>
-    <pubDate>Sat, 19 Dec 2026 07:30:00 +0100</pubDate>
-    <description>AI-tools, hockey, conceptontwikkeling, gebiedsontwikkeling, projectontwikkeling en een lach en een les.</description>
+    <pubDate>Sat, 19 Dec 2026 07:30:00 +0000</pubDate>
+    <description>De oude stijl, ter vergelijking.</description>
     <enclosure url="https://stefenwerner.github.io/bp-k7q3x9/afl_2026-12-19.mp3" length="10034925" type="audio/mpeg"/>
     <itunes:duration>1254</itunes:duration>
   </item>
