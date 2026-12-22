@@ -10,9 +10,19 @@
   <itunes:block>Yes</itunes:block>
   <image><url>https://stefenwerner.github.io/bp-k7q3x9/omslag.jpg</url><title>Bijpraten S&amp;E</title><link>https://stefenwerner.github.io/bp-k7q3x9/</link></image>
   <item>
+    <title>Bijpraten van 22 december 2026</title>
+    <guid isPermaLink="false">afl-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 07:30:00 +0100</pubDate>
+    <description>AI-gespreksanalyse bij onderhandelingen en pitches · Wouter Tazelaar vertrekt bij dames HGC · Waterschap als partner bij gebiedsontwikkeling · Door Bouwen Tijdens Juridische Onzekerheid · Buttons voor politieke overstappers in Den Haag</description>
+    <content:encoded><![CDATA[<p><b>AI Tools Radar</b></p><ul><li>AI-gespreksanalyse bij onderhandelingen en pitches (<a href="https://shows.acast.com/ai-je-nieuwe-collega2/episodes/102-de-ultieme-wingman-daten-met-behulp-van-ai">AI Nieuwe Collega</a>)</li></ul><p><b>Langs de Lijn</b></p><ul><li>Wouter Tazelaar vertrekt bij dames HGC (<a href="https://www.hockey.nl/nieuws/trainerscarrousel-hk-wouter-tazelaar-per-direct-weg-bij-dames-hgc">Hockey.nl (KNHB nieuws)</a>)</li><li>Stadiontribunes tegenover clubhuiscultuur bij tophockey (<a href="https://www.hockey.nl/nieuws/nog-een-keer-de-uitzinnige-vreugde-bij-de-landstitel-van-rotterdam">Hockey.nl (KNHB nieuws)</a>)</li></ul><p><b>De Ruimte In</b></p><ul><li>Waterschap als partner bij gebiedsontwikkeling (<a href="https://stadszaken.nl/artikel/9739/waterschappen-willen-van-toetser-naar-netwerkpartner">Stadszaken.nl (stedelijke &amp; ruimtelijke ontwikkeling)</a>)</li><li>Agglomeratieschaduw rondom Groot-Amsterdam (<a href="https://stadszaken.nl/artikel/9738/agglomeratieschaduw-zet-regio-s-rond-amsterdam-op-achterstand">Stadszaken.nl (stedelijke &amp; ruimtelijke ontwikkeling)</a>)</li><li>Renovatie boven huurbescherming in Amsterdam-Zuid (<a href="https://nul20.nl/hof-renovatie-ruysdaelstraat-gaat-voor-zittende-huurders">NUL20 (wonen &amp; stedelijke bouw)</a>)</li></ul><p><b>Van Plan naar Pand</b></p><ul><li>Door Bouwen Tijdens Juridische Onzekerheid (<a href="https://omny.fm/shows/vastgoed-gezocht/doorbouwen-terwijl-de-bezwaarprocedure-nog-loopt">Podcast: Vastgoed Gezocht (BNR)</a>)</li></ul><p><b>De Lach &amp; De Les</b></p><ul><li>Buttons voor politieke overstappers in Den Haag (<a href="https://speld.nl/2026/12/21/rechtse-politici-gevraagd-partijbutton-te-dragen-van-huidige-partij">De Speld (inspiratie voor droogkomische satire)</a>)</li></ul>]]></content:encoded>
+    <enclosure url="https://stefenwerner.github.io/bp-k7q3x9/afl_2026-12-22.mp3" length="8590568" type="audio/mpeg"/>
+    <itunes:duration>1074</itunes:duration>
+    <podcast:chapters url="https://stefenwerner.github.io/bp-k7q3x9/hoofdstukken_2026-12-22.json" type="application/json+chapters"/>
+  </item>
+  <item>
     <title>Bijpraten van 20 december 2026</title>
     <guid isPermaLink="false">afl-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 07:30:00 +0000</pubDate>
+    <pubDate>Sun, 20 Dec 2026 07:30:00 +0100</pubDate>
     <description>OpenAI lanceert GPT-6.3 Astra · Stadiongekte rond Marijne in India · Ontwikkelaars betalen mee aan Haagse tramlijn · Transformatie Nieuwe Kadekwartier in Arnhem · Bas al vier dagen wakker na kerstborrel</description>
     <content:encoded><![CDATA[<p><b>AI Tools Radar</b></p><ul><li>OpenAI lanceert GPT-6.3 Astra</li><li>OpenAI introduceert Skydive voor Mac</li></ul><p><b>Langs de Lijn</b></p><ul><li>Stadiongekte rond Marijne in India</li></ul><p><b>De Ruimte In</b></p><ul><li>Ontwikkelaars betalen mee aan Haagse tramlijn</li><li>Amsterdam versoepelt regels om beleggers te lokken</li><li>Te veel horeca ingetekend in nieuwbouwplinten</li></ul><p><b>Van Plan naar Pand</b></p><ul><li>Transformatie Nieuwe Kadekwartier in Arnhem</li><li>Transformatie en geschiedenis van Oud IJmuiden</li></ul><p><b>De Lach &amp; De Les</b></p><ul><li>Bas al vier dagen wakker na kerstborrel (<a href="https://speld.nl/2026/12/18/bas-is-4-dagen-na-kerstborrel-op-werk-nog-steeds-wakker-stond-geen-eindtijd-bij">De Speld (inspiratie voor droogkomische satire)</a>)</li></ul>]]></content:encoded>
     <enclosure url="https://stefenwerner.github.io/bp-k7q3x9/afl_2026-12-20.mp3" length="11079515" type="audio/mpeg"/>
@@ -22,7 +32,7 @@
   <item>
     <title>Bijpraten van 19 december 2026</title>
     <guid isPermaLink="false">afl-2026-12-19</guid>
-    <pubDate>Sat, 19 Dec 2026 07:30:00 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 07:30:00 +0100</pubDate>
     <description>De oude stijl, ter vergelijking.</description>
     <enclosure url="https://stefenwerner.github.io/bp-k7q3x9/afl_2026-12-19.mp3" length="10034925" type="audio/mpeg"/>
     <itunes:duration>1254</itunes:duration>
